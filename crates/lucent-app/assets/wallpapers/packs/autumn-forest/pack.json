@@ -1,0 +1,26 @@
+{
+  "id": "autumn-forest",
+  "name": "Autumn Forest",
+  "author": "ansimuz (Luis Zuno)",
+  "source": "https://opengameart.org/content/forest-background",
+  "description": "Warm golden light falling through layers of autumn trees.",
+  "license": "CC0 1.0 (public domain)",
+  "layers": [
+    {
+      "file": "back-trees.png",
+      "speed": 1
+    },
+    {
+      "file": "lights.png",
+      "speed": 1
+    },
+    {
+      "file": "middle-trees.png",
+      "speed": 4
+    },
+    {
+      "file": "front-trees.png",
+      "speed": 10
+    }
+  ]
+}

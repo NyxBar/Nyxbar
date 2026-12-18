@@ -1,0 +1,17 @@
+spec = 1
+id = "nyxbar.castle"
+name = "Medieval castle"
+version = "1.0.0"
+author = "Nyxbar"
+license = "MIT"
+description = "A castle in the mist under a full moon, its flags on the wind."
+type = "shader"
+entry = "castle.wgsl"
+
+[properties.speed]
+type = "slider"
+label = "Speed"
+min = 0.0
+max = 3.0
+default = 1.0
+step = 0.1

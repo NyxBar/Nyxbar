@@ -1,0 +1,30 @@
+{
+  "id": "mountain-dusk",
+  "name": "Mountain Dusk",
+  "author": "ansimuz (Luis Zuno)",
+  "source": "https://opengameart.org/content/mountain-at-dusk-background",
+  "description": "Moonlit peaks and pine forests under a violet dusk sky.",
+  "license": "CC0 1.0 (public domain)",
+  "layers": [
+    {
+      "file": "sky.png",
+      "speed": 0
+    },
+    {
+      "file": "far-mountains.png",
+      "speed": 1
+    },
+    {
+      "file": "mountains.png",
+      "speed": 3
+    },
+    {
+      "file": "trees.png",
+      "speed": 7
+    },
+    {
+      "file": "foreground-trees.png",
+      "speed": 14
+    }
+  ]
+}

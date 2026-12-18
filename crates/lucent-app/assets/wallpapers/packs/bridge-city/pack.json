@@ -1,0 +1,26 @@
+{
+  "id": "bridge-city",
+  "name": "Bridge City",
+  "author": "Gustavo Saraiva",
+  "source": "https://opengameart.org/content/city-parallax-pixel-art",
+  "description": "A starry night skyline with red suspension bridges.",
+  "license": "CC0 1.0 (public domain)",
+  "layers": [
+    {
+      "file": "sky.png",
+      "speed": 0
+    },
+    {
+      "file": "far-buildings.png",
+      "speed": 2
+    },
+    {
+      "file": "buildings.png",
+      "speed": 5
+    },
+    {
+      "file": "bridges.png",
+      "speed": 12
+    }
+  ]
+}

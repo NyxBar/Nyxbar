@@ -1,0 +1,22 @@
+{
+  "id": "warped-city",
+  "name": "Warped City",
+  "author": "ansimuz (Luis Zuno)",
+  "source": "https://opengameart.org/content/warped-city",
+  "description": "A cyberpunk skyline glowing against a red horizon.",
+  "license": "CC0 1.0 (public domain)",
+  "layers": [
+    {
+      "file": "sky.png",
+      "speed": 0
+    },
+    {
+      "file": "far-buildings.png",
+      "speed": 3
+    },
+    {
+      "file": "near-buildings.png",
+      "speed": 8
+    }
+  ]
+}

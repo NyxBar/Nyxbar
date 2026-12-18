@@ -1,0 +1,17 @@
+spec = 1
+id = "nyxbar.sakura"
+name = "Sakura gate"
+version = "1.0.0"
+author = "Nyxbar"
+license = "MIT"
+description = "A red gate in still water, petals on the wind. Anime style."
+type = "shader"
+entry = "sakura.wgsl"
+
+[properties.speed]
+type = "slider"
+label = "Speed"
+min = 0.0
+max = 3.0
+default = 1.0
+step = 0.1

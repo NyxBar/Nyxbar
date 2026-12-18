@@ -1,0 +1,22 @@
+{
+  "id": "tall-forest",
+  "name": "Tall Forest",
+  "author": "ansimuz (Luis Zuno)",
+  "source": "https://opengameart.org/content/sunnyland-tall-forest-environment",
+  "description": "Towering trees and bright green undergrowth.",
+  "license": "CC0 1.0 (public domain)",
+  "layers": [
+    {
+      "file": "back.png",
+      "speed": 1
+    },
+    {
+      "file": "far.png",
+      "speed": 4
+    },
+    {
+      "file": "middle.png",
+      "speed": 9
+    }
+  ]
+}

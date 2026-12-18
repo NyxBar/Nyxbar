@@ -1,0 +1,42 @@
+{
+  "id": "green-valley",
+  "name": "Green Valley",
+  "author": "MatiasVME",
+  "source": "https://opengameart.org/content/parallax-background-forest-pixel-art",
+  "description": "Snow-capped hills, drifting clouds and a pine valley on a bright day.",
+  "license": "CC0 1.0 (public domain)",
+  "layers": [
+    {
+      "file": "sky.png",
+      "speed": 0
+    },
+    {
+      "file": "sun.png",
+      "speed": 0
+    },
+    {
+      "file": "clouds.png",
+      "speed": 3
+    },
+    {
+      "file": "mountains-far.png",
+      "speed": 1
+    },
+    {
+      "file": "mountains-mid.png",
+      "speed": 2
+    },
+    {
+      "file": "mountains-near.png",
+      "speed": 4
+    },
+    {
+      "file": "rocks.png",
+      "speed": 8
+    },
+    {
+      "file": "trees.png",
+      "speed": 12
+    }
+  ]
+}

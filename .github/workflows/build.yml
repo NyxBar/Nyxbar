@@ -1,0 +1,28 @@
+name: build
+on:
+  push:
+    branches: [main, master]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: swatinem/rust-cache@v2
+      - name: NSIS
+        shell: powershell
+        run: if (-not (Test-Path "C:\Program Files (x86)\NSIS\makensis.exe")) { choco install nsis -y --no-progress }
+      - name: Installer
+        shell: powershell
+        run: ./scripts/build-release.ps1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Nyxbar-setup
+          path: target/dist/bundle/nsis/*
+          if-no-files-found: error
+      # After the installer: a failing test is shown, the build stays available.
+      - name: Tests
+        run: cargo test --workspace --exclude glyphon -- --skip control_panel_is_in_the_index

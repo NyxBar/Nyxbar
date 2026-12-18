@@ -1,0 +1,17 @@
+spec = 1
+id = "nyxbar.spell"
+name = "Spell"
+version = "1.0.0"
+author = "Nyxbar"
+license = "MIT"
+description = "A turning magic circle with rising sparks. Anime style."
+type = "shader"
+entry = "spell.wgsl"
+
+[properties.speed]
+type = "slider"
+label = "Speed"
+min = 0.0
+max = 3.0
+default = 1.0
+step = 0.1

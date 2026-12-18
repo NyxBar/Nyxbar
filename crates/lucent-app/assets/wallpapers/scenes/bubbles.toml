@@ -1,0 +1,17 @@
+spec = 1
+id = "nyxbar.bubbles"
+name = "Glass bubbles"
+version = "1.0.0"
+author = "Nyxbar"
+license = "MIT"
+description = "Glass discs drifting over coloured light."
+type = "shader"
+entry = "bubbles.wgsl"
+
+[properties.speed]
+type = "slider"
+label = "Speed"
+min = 0.0
+max = 3.0
+default = 1.0
+step = 0.1
