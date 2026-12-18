@@ -72,9 +72,10 @@ PC only and never sends it anywhere.
 
 ## Status
 
-Version **0.7.0**. The code type-checks and its tests pass in our test harness, but this build has not yet been run on a
-real Windows 11 PC. Please check the screen rim light, the store and developer widgets (they need real keys) and the
-stock watchlist first, and [open an issue](../../issues) if something breaks.
+Version **0.7.0**. It builds on GitHub's Windows runner, every test passes, and the installer is attached to each
+build (Actions › build › Nyxbar-setup). It has not yet been tried by hand on a real Windows 11 PC, so please check the
+screen rim light, the store and developer widgets (they need real keys) and the stock watchlist first, and
+[open an issue](../../issues) if something breaks.
 
 ## Credits
 
