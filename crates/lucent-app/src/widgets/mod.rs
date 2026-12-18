@@ -974,7 +974,7 @@ mod tests {
         let missing: Vec<&str> = KNOWN.iter().map(|&(id, _)| id).filter(|&id| id != "apps" && make(id).is_none()).collect();
         let allowed: Vec<&str> = if lucent_core::win32::power::has_battery() { Vec::new() } else { vec!["battery"] };
         assert_eq!(missing, allowed, "no native widget for {missing:?}");
-        assert_eq!(KNOWN.len(), 67, "63 widgets of Lucent Obsidian (its links tile left out), plus Control Center, Timer, Power and Recycle Bin");
+        assert_eq!(KNOWN.len(), crate::picker::CATALOG.len(), "every widget the dock knows is offered in the picker");
     }
 
     #[test]
