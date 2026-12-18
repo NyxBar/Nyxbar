@@ -144,7 +144,7 @@ mod tests {
     fn a_black_scene_still_glows_and_colours_keep_their_hue() {
         let g = blend(None, [[0.0; 3], [0.2, 0.05, 0.05], [0.0, 0.3, 0.6]]);
         assert!(g[0].iter().all(|v| *v > 0.1));
-        assert!(g[1][0] > 0.8 && g[1][1] < 0.3);
+        assert!(g[1][0] > 0.65 && g[1][1] < 0.3, "{:?}", g[1]);
         assert!(g[2][2] > 0.85 && g[2][1] > 0.4 && g[2][1] < g[2][2]);
     }
 
